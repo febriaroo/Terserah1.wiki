@@ -39,12 +39,14 @@ Direction - Show user how to get into the place.
 
 # MVP Milestones
 Week 4:
-- Design interface of Terserah
+- Integrated with the API
+- Get User Location
+- Get Nearest Restaurant
 
 Week 5:
+- Design interface of Terserah
 - Develop the home screen
 - Develop user preferences screen
-- Integrated with the API
 
 Week 6:
 - Develop the result screen
